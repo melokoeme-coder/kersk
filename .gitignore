@@ -1,0 +1,12 @@
+# Obsidian: 端末ごとに変わる設定・キャッシュは同期しない
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.DS_Store
+
+# ゴミ箱
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
